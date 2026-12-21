@@ -1,0 +1,15 @@
+{
+  "name": "island-royale",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/copy-three.js",
+    "sync": "npm run setup && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "three": "0.128.0"
+  }
+}
